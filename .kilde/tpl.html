@@ -106,7 +106,7 @@ dialog{border:0;padding:0;background:rgba(14,13,12,.97);color:#eee;width:100vw;h
 dialog::backdrop{background:rgba(0,0,0,.8)}
 dialog .box{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%}
 dialog .bar{display:flex;align-items:center;gap:12px;padding:10px 16px;font-size:14px;color:#bbb}
-dialog .bar span{margin-right:auto}
+dialog .bar span{margin-right:auto}:fullscreen dialog{background:#000}#lbFull{display:grid;place-items:center}#lbFull[hidden]{display:none}
 dialog .stage{display:flex;align-items:center;justify-content:center;padding:0 12px;position:relative}
 dialog .stage img{max-height:100%;max-width:100%;object-fit:contain;background:#fff;box-shadow:0 10px 40px #000}
 dialog .cap{padding:12px 16px 18px;text-align:center;max-width:60em;margin:0 auto;font-size:15px;color:#ddd;min-height:20px}
@@ -212,7 +212,7 @@ dialog button:focus-visible{outline:2px solid #cbbfa9}
 
 <dialog id="lb" aria-label="Postkort i stort format">
 <div class="box">
-<div class="bar"><span id="lbInfo"></span><button id="lbClose" aria-label="Lukk">✕</button></div>
+<div class="bar"><span id="lbInfo"></span><button id="lbFull" aria-label="Fullskjerm" title="Fullskjerm (F)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="lbClose" aria-label="Lukk">✕</button></div>
 <div class="stage"><img id="lbImg" alt=""><button class="nav prev" id="lbPrev" aria-label="Forrige kort"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="nav next2" id="lbNext" aria-label="Neste kort"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 <div class="cap" id="lbCap"></div>
 </div>
@@ -277,9 +277,9 @@ function show(i){
 document.body.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=+b.dataset.id;const x0=all.find(x=>x.id==id);curList=b.closest('.chap')?byCh[x0.ch]:[x0];show(curList.indexOf(x0));if(!lb.open)lb.showModal()});
 document.getElementById('lbPrev').addEventListener('click',()=>show(cur-1));
 document.getElementById('lbNext').addEventListener('click',()=>show(cur+1));
-document.getElementById('lbClose').addEventListener('click',()=>lb.close());
+const lbFull=document.getElementById('lbFull');const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;const fsOn=()=>{const r=document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen;const p=r&&r.call(document.documentElement);p&&p.catch&&p.catch(()=>{})};const fsOff=()=>(document.exitFullscreen||document.webkitExitFullscreen).call(document);if(!(document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen))lbFull.hidden=true;const fsToggle=()=>{fsEl()?fsOff():fsOn()};lbFull.addEventListener('click',fsToggle);const fsSync=()=>{const on=!!fsEl();lbFull.setAttribute('aria-label',on?'Avslutt fullskjerm':'Fullskjerm');lbFull.title=on?'Avslutt fullskjerm (F)':'Fullskjerm (F)'};document.addEventListener('fullscreenchange',fsSync);document.addEventListener('webkitfullscreenchange',fsSync);document.getElementById('lbClose').addEventListener('click',()=>{if(fsEl())fsOff();lb.close()});lb.addEventListener('close',()=>{if(fsEl())fsOff()});
 lb.addEventListener('click',e=>{if(e.target.classList.contains('stage'))lb.close()});
-lb.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1)});
+lb.addEventListener('keydown',e=>{if(e.key=='f'||e.key=='F')fsToggle();if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1)});
 let sx=null;
 lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
 lb.addEventListener('touchend',e=>{if(sx==null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1));sx=null});
