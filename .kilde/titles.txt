@@ -1,0 +1,578 @@
+1|Holmestrand
+2|Smørstein. Sandebukten.
+3|Holm. Sandebukten.
+4|Fra Holm
+5|Parti fra Bogen.
+6|Holmestrandsfjorden.
+7|Framnes ved Holmestrand.
+8|Holmestrandsfjorden.
+9|Fjeldparti.
+10|Parti fra Holmestrand.
+11|Holmestrand. Udsigt fra fjeldet paa Ramberg
+12|Holmestrand. Drammensveien.
+13|Holmestrand.
+14|Holmestrand.
+15|Holmestrand
+16|Holmestrand
+17|Holmestrand
+18|Holmestrand.
+19|Holmestrand.
+20|Holmestrand
+21|Holmestrand.
+22|Holmestrand
+23|Jernbaneveien til Holmestrand.
+24|Holmestrand.
+25|Holmestrand.
+26|Holmestrand
+29|Holmestrand.
+30|Holmestrand
+31|Holmestrand.
+34|Fra Holmestrand
+35|Holmestrand. Badet
+36|Drammensveien, Holmestrand
+38|Holmestrand.
+39|Utsigt fra Holmestrand.
+40|Holmestrand. Badet.
+41|Hilsen fra Holmestrand. Veien til Badet
+42|Holmestrand
+43|Fra Holmestrand
+44|Holmestrand, Badet
+45|Holmestrand
+46|Holmestrand. Badet.
+47|Fra Holmestrand
+48|Holmestrand. Badet.
+49|Holmestrand. Strømbadet
+50|Holmestrand. Badet.
+51|Holmestrand. Badet.
+52|Holmestrand. Bodel.
+53|Holmestrand. Badet
+54|Holmestrand. Utsigt over fjorden.
+55|Holmestrands Bad
+56|Holmestrand
+57|Holmestrand.
+58|Holmestrand. Badet.
+59|Holmestrand Bad
+60|Utsikt fra Holmestrand
+61|Holmestrand. Utsigt over fjorden med Badhuset.
+62|Holmestrand. Badet.
+63|Holmestrand. Badet.
+64|Holmestrand Jernbanestation
+65|Holmestrand. Drammensveien, Jernbanestationen.
+66|Holmestrand. Jernbanestationen.
+67|Holmestrand, Jernbanestationen
+68|Holmestrand. Jernbanestationen.
+69|Holmestrand. Jernbanestationen.
+70|Holmestrand Jernbanestasjon.
+71|Holmestrand. Jernbanestationen.
+72|Jernbanestationen, Holmestrand
+73|Holmestrand. Jernbanestation.
+74|Holmestrand.
+75|Holmestrand. Jernbanestationen.
+76|Holmestrand. Jernbanestation
+77|Holmestrand. Jernbanestationen.
+78|Holmestrand, Drammensveien, Jernbanestationen
+79|Holmestrand. Stb. Jernbanestation.
+80|Holmestrand. Drammensveien, Jernbanestationen.
+81|Holmestrand, Jernbanestationen
+82|Holmestrand.
+83|Holmestrand Jernbanestationen
+84|Fra Holmestrand
+85|Fra Holmestrand.
+86|Holmestrand.
+88|Holmestrand. Hotel Societeten
+89|Velkommen! Holmestrand. Hotel Societeten
+90|Hotel Societeten, Holmestrand
+91|Holmestrand, Hotel Societeten
+92|Hilsen fra Holmestrand. Hotel Societeten
+93|Holmestrand. Hotel Societeten.
+94|Holmestrand. Hotel Societeten
+95|Holmestrand. Societeten
+96|Holmestrand, Hotel Societeten.
+97|Holmestrand. Hotel Societeten.
+98|Holmestrand, Hotel Societeten
+99|Holmestrand. Societeten.
+100|Societeten, Holmestrand
+101|Holmestrand. Societeten.
+102|Holmestrand
+103|Fra Holmestrand
+104|Holmestrand Hotel Societeten
+105|Holmestrand. Hotel Societeten.
+106|Hillestad kirke
+107|Holmestrand. Kirken.
+108|Holmestrand. Kirken.
+109|Holmestrand. Kirken
+110|Holmestrand Kirke
+111|Holmestrand. Kirken
+112|Holmestrand kirke
+113|Holmestrand.
+114|Holmestrand. Kirken.
+115|Holmestrand. Kirken.
+116|Holmestrand.
+117|Parti fra Holmestrand.
+118|Holmestrand.
+119|Holmestrand.
+120|Botne Kirke.
+121|Botne kirke
+122|Botne kirke.
+123|Holmestrand.
+124|Jarlsberg. Botne kirke
+125|Hillestad kirke
+126|Hillestad i Jarlsberg
+127|Holmestrand. Parti fra Havnen.
+128|Bryggeparti, Holmestrand
+129|Viken, Holmestrand
+130|Holmestrand. Bryggeparti.
+132|Holmestrand. Havnen.
+133|Fra Holmestrand.
+134|Holmestrand. Havnen
+135|Holmestrand.
+136|Holmestrand.
+137|Fra Holmestrand.
+138|Dampskibsbryggen. Holmestrand
+139|Holmestrand.
+140|Holmestrand.
+141|Holmestrand.
+142|Holmestrand.
+144|Holmestrand.
+145|Holmestrand.
+146|Holmestrand.
+147|Holmestrand.
+148|Holmestrand. Indre Havn
+149|Holmestrand. Indre Havn.
+150|Holmestrand
+151|Holmestrand.
+152|Holmestrand
+153|Holmestrand. Parti fra Fjorden.
+154|Holmestrand, Havnen
+155|Holmestrand.
+157|Holmestrand.
+158|Holmestrand.
+160|Holmestrand
+161|Holmestrand. Fra bryggen.
+163|Holmestrand.
+164|Utsikt over Holmestrand.
+165|Utsikt over Holmestrand.
+166|Holmestrand
+167|Holmestrand
+168|Holmestrand
+169|Holmestrand
+170|Holmestrand. Fra bryggen.
+173|Holmestrand. Langgaden.
+174|Holmestrand. Langgaden
+175|Holmestrand. Raadhuspladsen.
+176|Holmestrand
+177|Holmestrand.
+178|Holmestrand, Langgaden
+179|Holmestrand. Langgaden
+180|Langgaten, Holmestrand
+181|Holmestrand. Langgaden nordover.
+182|Parti fra Holmestrand. Storgaden.
+183|Holmestrand. Langgaden
+184|Holmestrand. Langgaden.
+185|Holmestrand. Langgaden nordover.
+186|Holmestrand. Langgaden.
+187|Holmestrand
+188|Holmestrand
+189|Holmestrand
+190|Holmestrand. Langgaten
+191|Fra Holmestrand.
+192|Holmestrand
+193|Fra Holmestrand.
+194|Holmestrand. Langgaden.
+195|Holmestrand.
+197|Holmestrand. Langgaden
+198|Parti fra Holmestrand
+199|Holmestrand. Langgaten
+200|Holmestrand. Langgaten
+201|Holmestrand. Langgaden
+203|Holmestrand. Torvet
+204|Holmestrand.
+205|Holmestrand.
+206|Holmestrand. Torvet.
+207|Holmestrand. Torvet
+208|Holmestrand. Torvet
+209|Holmestrand
+210|Holmestrand. Torvet.
+211|Torvet, Holmestrand
+212|Holmestrand
+213|Holmestrand.
+214|Fra Holmestrand.
+215|Holmestrand
+216|Holmestrand. Hovedbanens st.
+217|Holmestrand. Torvet.
+218|Holmestrand.
+219|Holmestrand
+220|Holmestrand. Parken.
+221|Holmestrand.
+222|Holmestrand
+223|Holmestrand. Parken
+224|Holmestrand
+225|Holmestrand
+226|Langgaten, Holmestrand.
+227|Holmestrand. Torvet og Parken.
+229|Holmestrand. Torget
+230|Torvet, Holmestrand.
+231|Holmestrand. Torvet.
+232|Holmestrand.
+233|Holmestrand. Folke og Middelskolen. Læreskolen.
+234|Fra Holmestrand.
+235|Holmestrand. Folkeskolen
+236|Holmestrand. Skolen og Seminariet.
+237|Holmestrand.
+238|Holmestrand
+239|Holmestrand. Skolerne.
+240|Holmestrand. Lærerskolen.
+241|Holmestrand, Seminariet.
+242|Holmestrand.
+243|Seminariet, Holmestrand
+244|Holmestrand. Seminariet
+245|Holmestrand.
+246|Holmestrand Skole.
+247|Holmestrand. Stiftsseminaret.
+248|Holmestrand.
+249|Holmestrand
+250|Holmestrand
+251|Holmestrand.
+252|Holmestrand. Parti fra Fjorden.
+253|Holmestrand.
+254|Holmestrand.
+255|Holmestrand.
+256|Holmestrand. Parti fra fjorden
+257|Holmestrand
+258|Fra Holmestrand.
+259|Holmestrand.
+260|Holmestrand.
+261|Holmestrand. Nedre Gausen (Rektorboligen)
+262|Holmestrand Skole.
+263|Holmestrand
+264|Holmestrand
+265|Holmestrand
+266|Holmestrand. Skolerne.
+267|Holmestrand.
+268|Holmestrand. Skolen og Semenariet
+269|Holmestrand
+270|Holmestrand. Skolen og Semenariet
+271|Holmestrand. Godt Nytaar!
+272|Holmestrand.
+273|Holmestrand. Seminariet
+274|Holmestrand
+275|Holmestrand, Rektorboligen
+276|Holmestrand. Lærerskolens Rektorbolig.
+277|Rektorboligen. Holmestrand
+278|Holmestrand. Gausen
+279|Rektorboligen Holmestrand.
+280|Holmestrand.
+282|Holmestrand.
+283|Parti ved Holmestrand.
+284|Holmestrand.
+285|Holmestrand. Bilet.
+286|Elektricitetsværket
+287|Holmestrand
+288|Holmestrand.
+289|Parti fra Holmestrand
+290|Holmestrand.
+291|Parti fra Holmestrand.
+293|Holmestrand, Toldboden.
+294|Parti fra Holmestrand.
+295|Holmestrand, Hans Hein Nysoms bauta
+296|Holmestrand.
+297|Holmestrand.
+298|Holmestrand.
+299|Holmestrand. Bakkegd.
+301|Holmestrand
+302|Holmestrand
+303|Holmestrand
+304|Fra Holmestrand
+305|Langgaten, Holmestrand.
+306|Holmestrand.
+307|Holmestrand. Gateparti
+308|Holmestrand.
+309|Bekkegaten, Holmestrand.
+310|Nysoms Bauta, Holmestrand.
+311|Holmestrand. Den off. Skole for Døve
+312|Holmestrand.
+313|Fra Holmestrand.
+314|Holmestrand.
+316|Holmestrand.
+317|Holmestrand.
+318|Holmestrand. Langgaden.
+319|Holmestrand, Langgaden
+320|Fra Holmestrand
+321|Fra Holmestrand.
+322|Holmestrand.
+323|Holmestrand
+324|Holmestrand. Seminariegaden.
+325|Holmestrand.
+326|Holmestrand, Langgaten
+327|Holmestrand.
+328|Holmestrand, Raadhuset.
+329|Glædelig Jul
+330|Holmestrand. Raadhuset
+331|Holmestrand, Raadhuset
+332|Raadhuset, Holmestrand
+333|Holmestrand. Raadhuspladsen.
+334|Holmestrand.
+335|Fra Holmestrand
+336|Holmestrand. Oversigt.
+337|Holmestrand. Panorama.
+338|Nordre Bydel, Holmestrand
+339|Holmestrand.
+340|Holmestrand.
+341|Holmestrand
+342|Holmestrand
+343|Holmestrand. Nordover til Øerne.
+344|Holmestrand.
+345|Holmestrand
+346|Holmestrand. Nordre Bydel.
+347|Holmestrand
+348|Holmestrand.
+349|Holmestrand. Udsigt nordover.
+350|Holmestrand
+351|Fra Holmestrand.
+352|Holmestrand. Nordre Bydel.
+353|Holmestrand
+354|Fra Holmestrand.
+355|Holmestrand. Nordover
+356|Holmestrand.
+357|Holmestrand. Oversigt.
+358|Holmestrand.
+359|Parti af Byens midtre Del.
+360|Holmestrand. Flyvefoto
+361|Parti af Byen.
+362|Holmestrand.
+363|Fra Holmestrand.
+364|Midtre Bydel, Holmestrand
+365|Parti af Holmestrand.
+366|Holmestrand.
+367|Holmestrand.
+368|Holmestrand.
+369|Holmestrand
+370|Holmestrand. Oversigt.
+371|Holmestrand.
+372|Holmestrand. Nordre Bydel.
+373|Holmestrand
+374|Holmestrand
+375|Holmestrand
+376|Holmestrand.
+377|Hilsen fra Holmestrand.
+378|Holmestrand fra Fjellet.
+379|Holmestrand. Udsigt fra Fjeldet nordover.
+380|Holmestrand
+381|Fra Holmestrand.
+382|Holmestrand
+383|Holmestrand.
+384|Holmestrand
+385|Holmestrand
+386|Holmestrand
+387|Holmestrand
+388|Holmestrand. Panorama
+389|Fra Holmestrand
+390|Holmestrand. Søndre Bydel
+391|Holmestrand
+392|Holmestrand. Glædelig Jul! Godt Nytaar!
+393|Oversigt over søndre Bydel, Holmestrand
+394|Holmestrand
+395|Holmestrand
+396|Holmestrand.
+397|Utsikt over Holmestrand
+398|Holmestrand.
+399|Holmestrand
+400|Holmestrand.
+401|Holmestrand.
+402|Holmestrand.
+403|Holmestrand.
+404|Holmestrand. Utsigt fra Ekelundaasen.
+405|Holmestrand
+406|Holmestrand
+407|Holmestrand. Panorama
+408|Holmestrand.
+409|Holmestrand. Udsigt fra Fjeldet sydover.
+410|Holmestrand.
+411|Holmestrand.
+412|Holmestrand
+413|Holmestrand. Udsigt fra Fjeldet sydover.
+414|Holmestrand.
+415|Holmestrand
+416|Holmestrand.
+417|Holmestrand.
+418|Holmestrand
+419|Holmestrand
+420|Holmestrand.
+421|Holmestrand.
+422|Holmestrand. Udsigt fra Fjeldet sydover.
+423|Parti af Byens søndre Del.
+424|Holmestrand
+425|Holmestrand
+426|Holmestrand.
+427|Holmestrand.
+428|Dunkebæk, Holmestrand
+429|Holmestrand, Morten Müllers Furu
+430|Holmestrand
+431|Parti ved Holmestrand.
+432|Holmestrand. Stemningsbillede.
+433|Holmestrand.
+434|Holmestrand.
+435|Holmestrand. Mulviken.
+436|Holmestrand.
+437|Holmestrand. Parti fra Jernbanelinien i Bilis
+438|Holmestrand. Utsigt fra Ekelundaasen.
+439|Holmestrand. Melkefabriken.
+440|Holmestrand. Melkefabriken.
+441|Holmestrand. Alleminiumsfabrikken
+442|Holmestrand. Melkefabriken
+443|Trævarefabrikken.
+444|Holmestrand
+445|Holmestrand. Melkefabriken.
+446|Holmestrand, Melkefabrikken
+447|Holmestrand
+448|Dunkebæk, Holmestrand
+451|Holmestrand
+452|Holmestrand, Parti fra Dunkebæk.
+453|Fra Fiskernes Hjem.
+455|Holmestrand
+456|Holmestrand
+457|Holmestrand
+459|Holmestrand
+460|Holmestrand
+461|Holmestrand.
+463|Holmestrand-Vittingfosbanen.
+464|Holmestrand-Vittingfosbanen.
+465|Holmestrand-Vittingfosbanen.
+466|Holmestrand-Vittingfosbanen.
+467|Holmestrand-Vittingfosbanen.
+468|Holmestrand-Vittingfosbanen.
+469|Holmestrand-Vittingfosbanen
+470|Holmestrand-Vittingfosbanen.
+471|Holmestrand-Vittingfosbanen.
+472|Holmestrand-Vittingfosbanen.
+473|Holmestrand-Vittingfosbanen. Vittingfossen.
+474|Holmestrand-Vittingfosbanen. Vittingfossen.
+475|Tunellen, Holmestrand
+477|Holmestrand. Tunellen.
+478|Holmestrand. Tunellen.
+479|Haslestad St. og Landhandleriet.
+480|Holmestrand. Stationen for Vittingfosbanen.
+481|Holmestrand.
+482|Holmestrand.
+483|Holmestrand.
+484|Holmestrand
+485|Nyveien, Holmestrand
+486|Fra Holmestrand.
+487|S. Klev. Holmestrand
+488|Holmestrand. Söndre Klev.
+489|Holmestrand.
+490|Kleven, Holmestrand
+491|Holmestrand. Klevbraatet.
+493|Holmestrand. Klevbraatet.
+494|Holmestrand fra Hvidsten.
+496|Holmestrand. Nyveien
+498|Holmestrand. Nordre Klev.
+499|Holmestrand. Parti fra Nordre Klev.
+500|Holmestrand. Parti fra Nordre Klev.
+501|Fra Holmestrand
+502|Nordre Klev med Rove Sanatorium.
+503|Udsigt fra Montebello.
+504|Parti fra Kleven, Holmestrand
+505|Hilsen fra Holmestrand. Bellvue
+506|Udsigt fra Bellevue.
+507|Holmestrand. Nordre Kleven fra Bassinet.
+508|Nordre Klev, Holmestrand
+509|N. Klev, Holmestrand.
+510|Holmestrand.
+511|Holmestrand. Panorama.
+512|Holmestrand.
+513|Holmestrand.
+514|Holmestrand.
+515|Holmestrand. Nordre Kleven.
+516|N. Klev, Holmestrand
+517|Holmestrand. Løkkegaden.
+518|Holmestrand. Kleiva.
+519|Holmestrand. Kleven.
+520|N. Klev, Holmestrand.
+521|Holmestrand
+522|Parti fra Holmestrand
+523|Holmestrand.
+525|Rove
+526|Holmestrand. Øvre Rove
+527|Øvre Rove.
+528|Holmestrand. Sommerro.
+529|Holmestrand. Kleven. Rovegaard.
+530|Holmestrand. Furuen paa Ramberg.
+531|Holmestrand.
+532|Fra Holmestrand
+533|Holmestrand.
+534|Indlauget, Holmestrand
+535|Villa Rosenlund, Botne
+536|Holmestrand, Rosenlund
+537|Holmestrand, Ekeberg gård.
+538|Rove
+539|Hvitsten Gaard og Pensionat pr. Holmestrand.
+540|Rove Tuberkulosehjem.
+541|Rove Tuberkulosesykehus, Botne pr. Holmestrand.
+542|Hvidsten pr. Holmestrand
+543|Holmestrand og Rove
+547|Ekeberg pr. Holmestrand.
+548|Rove Tuberkulosesykehus, Botne pr. Holmestrand.
+550|Europahjelpens Barnekoloni, Grefsrud, Holmestrand
+551|Rove Tuberkulosehjem.
+553|Guldhaug. Botne
+554|Guldhaug pr. Holmestrand.
+555|Hynnaas i Botne
+556|Holmestrand.
+557|Botne
+558|Fra Hynnaas i Botne.
+559|Norheim
+560|Hillestad i Jarlsberg
+561|Fra Hillestadvand.
+562|Hillestad Station. Tbg.-Eidsfosbanen.
+563|Parti af Kronlien, Hillestad.
+564|Fra Hillestad
+566|Jarlsberg, Parti fra Hillestadvand.
+567|Hillestad st. i Jarlsberg.
+568|Hillestad
+569|Hildestad i Vestfold.
+570|Odderud Gård, Hillestad
+572|Betalende Feriekolonier, Hillestad.
+573|Hillestad i Jarlsberg
+574|Ant. J. Hillestad
+575|Fra Hillestad.
+576|Kronlien, Hillestad
+577|Fra Hillestad
+578|Parti fra Holmestrand.
+579|Holmestrand
+580|Parti fra Holmestrand.
+581|Parti fra Holmestrand.
+582|Parti fra Holmestrand.
+583|Parti fra Holmestrand.
+584|Parti fra Holmestrand, jan. 98.
+626|Holmestrand.
+627|Holmestrand. Nordre Bydel.
+628|Holmestrand. Oversigt.
+629|Holmestrand fra Hvidsten.
+630|Holmestrand.
+631|Hvidsten pr. Holmestrand
+632|Holmestrand
+633|Villa Rosenlund, Botne
+634|Fra Holmestrand
+635|Holmestrand. Raadhuset
+636|Holmestrand.
+637|Holmestrand. Sommerro.
+638|Holmestrand. Langgaden nordover.
+639|Parti fra Holmestrand.
+640|Holmestrand.
+641|Holmestrand. Skolen og Semenariet
+642|Holmestrand. Jernbanestationen.
+643|Holmestrand. Havnen.
+644|Holmestrand. Kirken.
+645|Holmestrand. Hotel Societeten. Velkommen!
+646|Holmestrand, Langgaten
+647|Parti ved Holmestrand.
+648|Holmestrand. Jernbanestationen.
+649|Holmestrand. Melkefabriken
+650|Hillestad st. i Jarlsberg.
+652|Holmestrand. Langgaden
+653|Holmestrand. Langgaden.
+654|Holmestrand. Badet.
+655|Holmestrand. Torvet.
+656|Holmestrand. Torvet
+37|Badet i Holmestrand
